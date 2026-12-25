@@ -4,7 +4,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "registry"
-        DOCKER_CMD = '"C:/Users/Chandana/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe"'
+        DOCKER_CMD = '"C:/Users/Chandana/AppData/Local/Programs/DockerDesktop/resources/bin/docker"'
     }
 
     stages {
